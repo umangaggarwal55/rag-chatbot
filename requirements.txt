@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+langgraph
+langchain
+langchain_text_splitters
+langchain-google-genai
+langchain-huggingface
+pypdf
+pinecone
+python-dotenv
+streamlit
